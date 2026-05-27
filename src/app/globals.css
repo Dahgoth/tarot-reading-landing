@@ -1,1 +1,111 @@
 @import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0a0a0f;
+  --color-bg-secondary: #111118;
+  --color-bg-tertiary: #18181f;
+  --color-bg-card: #14141c;
+  
+  --color-gold-100: #fef3e2;
+  --color-gold-200: #f5d799;
+  --color-gold-300: #e8b960;
+  --color-gold-400: #d4a017;
+  --color-gold-500: #c4952b;
+  --color-gold-600: #a67c1e;
+  
+  --color-cream-100: #faf8f5;
+  --color-cream-200: #f0ece6;
+  --color-cream-300: #e8e3db;
+  
+  --color-muted: #9898a0;
+  --color-muted-light: #b0b0b8;
+  --color-muted-dark: #5a5a64;
+  
+  --color-indigo-subtle: #1a1a2e;
+  --color-indigo-accent: #2d2d4a;
+  --color-indigo-glow: #3d3d6b;
+  
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(212, 160, 23, 0.1) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; }
+
+* {
+  opacity: 0;
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-cream-100);
+  font-family: var(--font-body);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-indigo-accent);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-indigo-glow);
+}
