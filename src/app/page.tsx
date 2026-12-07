@@ -103,7 +103,7 @@ export default function Home() {
           <div className="text-center mb-20">
             <p className="text-sm tracking-[0.3em] uppercase text-gold-400 mb-4">Services</p>
             <h2 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-light mb-6">
-              How I can <span className="text-gold-300 italic">help</span>
+              How I 123 can <span className="text-gold-300 italic">help</span>
             </h2>
             <p className="text-muted-light max-w-xl mx-auto">
               Three ways to connect with spirit, each tailored to your needs and setting.
